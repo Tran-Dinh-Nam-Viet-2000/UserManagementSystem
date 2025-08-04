@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UMS.Role.Domain\UMS.Roles.Domain.csproj" />
+    <ProjectReference Include="..\UMS.Shared.Domain\UMS.Shared.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

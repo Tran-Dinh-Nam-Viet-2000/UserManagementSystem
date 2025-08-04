@@ -1,0 +1,75 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "UMS.Auth.Domain/1.0.0": {
+        "dependencies": {
+          "UMS.Shared.Domain": "1.0.0",
+          "UMS.Users.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UMS.Auth.Domain.dll": {}
+        }
+      },
+      "UMS.Roles.Domain/1.0.0": {
+        "dependencies": {
+          "UMS.Shared.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UMS.Roles.Domain.dll": {}
+        }
+      },
+      "UMS.Shared.Application/1.0.0": {
+        "runtime": {
+          "UMS.Shared.Application.dll": {}
+        }
+      },
+      "UMS.Shared.Domain/1.0.0": {
+        "runtime": {
+          "UMS.Shared.Domain.dll": {}
+        }
+      },
+      "UMS.Users.Domain/1.0.0": {
+        "dependencies": {
+          "UMS.Roles.Domain": "1.0.0",
+          "UMS.Shared.Application": "1.0.0",
+          "UMS.Shared.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UMS.Users.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UMS.Auth.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UMS.Roles.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UMS.Shared.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UMS.Shared.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UMS.Users.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

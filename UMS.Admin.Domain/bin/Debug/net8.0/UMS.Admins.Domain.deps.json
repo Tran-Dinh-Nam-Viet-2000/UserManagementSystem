@@ -1,0 +1,50 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "UMS.Admins.Domain/1.0.0": {
+        "dependencies": {
+          "UMS.Roles.Domain": "1.0.0",
+          "UMS.Shared.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UMS.Admins.Domain.dll": {}
+        }
+      },
+      "UMS.Roles.Domain/1.0.0": {
+        "dependencies": {
+          "UMS.Shared.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UMS.Roles.Domain.dll": {}
+        }
+      },
+      "UMS.Shared.Domain/1.0.0": {
+        "runtime": {
+          "UMS.Shared.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UMS.Admins.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UMS.Roles.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UMS.Shared.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
